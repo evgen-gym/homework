@@ -1,0 +1,19 @@
+body{
+    background-image: url("https://sceneprints.com/cdn/shop/products/s-l1600_c604d276-e694-4c35-a980-eeb1a6494f78.jpg?v=1682630635&width=990");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin-left: 60px;
+}
+
+h1{
+    color: lightgrey;
+    margin-left: 30px;
+    margin-top: 50px;
+}
